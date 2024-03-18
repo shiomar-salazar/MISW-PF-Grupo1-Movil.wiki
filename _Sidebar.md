@@ -1,6 +1,5 @@
 Proyecto Final MISW4501 y MISW4502 Grupo 1 (Plataforma Movil)
 ## [Homepage](Home)
----
 * ### [Vision de Arquitectura](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/wiki/VisionArq)
 * ### [Modelo Vista Funcional](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/wiki/MVFuncional)
 * ### [Modelo Vista de Despliegue](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/wiki/MVDespliegue)
